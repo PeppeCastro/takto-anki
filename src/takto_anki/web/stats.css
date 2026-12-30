@@ -1,0 +1,13 @@
+.card, .container, .card-body, main {
+  background-color: var(--tkt-surface) !important;
+  border-color: var(--tkt-border) !important;
+  border-radius: var(--tkt-r-panel) !important;
+  color: var(--tkt-fg) !important;
+}
+.form-control, .form-select {
+  background-color: var(--tkt-surface-alt) !important;
+  color: var(--tkt-fg) !important;
+  border-color: var(--tkt-border) !important;
+  border-radius: var(--tkt-r-ctrl) !important;
+}
+a { color: var(--tkt-accent) !important; }

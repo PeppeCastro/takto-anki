@@ -1,0 +1,41 @@
+html, body, #root, .editor, .editor-area, main, .fields, .note-editor, .editor-toolbar, .toolbar, .container-fluid {
+  background: var(--tkt-bg) !important;
+  background-color: var(--tkt-bg) !important;
+  color: var(--tkt-fg) !important;
+}
+.editing-area, .field-container, .editor-field, .rich-text-editable, .plain-text-input,
+textarea, input[type="text"], input[type="search"], .tag-editor, .tag-input, .svelte-tags-input-layout {
+  background: var(--tkt-surface) !important;
+  background-color: var(--tkt-surface) !important;
+  color: var(--tkt-fg) !important;
+  border-color: var(--tkt-border) !important;
+  border-radius: var(--tkt-r-ctrl) !important;
+  box-shadow: none !important;
+}
+.editing-area:focus-within, .editor-field:focus-within, .field-container:focus-within,
+.rich-text-editable:focus, .rich-text-editable:focus-visible, .plain-text-input:focus,
+textarea:focus, input:focus {
+  border-color: var(--tkt-accent) !important;
+  outline: none !important;
+  box-shadow: 0 0 0 1px var(--tkt-accent) !important;
+}
+.label-container, .field-name, .label-name, .editor-field-header { color: var(--tkt-muted) !important; }
+button, .btn, .toolbar-button, .editor-toolbar button, .label-container button {
+  background: var(--tkt-pill) !important;
+  color: var(--tkt-fg-soft) !important;
+  border-color: var(--tkt-border) !important;
+  border-radius: var(--tkt-r-btn) !important;
+  box-shadow: none !important;
+}
+button:hover, .btn:hover, .toolbar-button:hover, .editor-toolbar button:hover {
+  background: var(--tkt-pill-hover) !important;
+  color: var(--tkt-fg) !important;
+  border-color: var(--tkt-border-strong) !important;
+}
+.toolbar-button.active, button.active, button[aria-pressed="true"] {
+  background: var(--tkt-accent-soft) !important;
+  border-color: var(--tkt-accent-border) !important;
+  color: var(--tkt-accent) !important;
+}
+html[data-tkt-invert-icons="true"] .editor-toolbar img,
+html[data-tkt-invert-icons="true"] .editor-toolbar svg { filter: invert(0.82); }

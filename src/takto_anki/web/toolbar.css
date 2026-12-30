@@ -1,0 +1,151 @@
+html {
+  margin: 0 !important;
+  padding: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  background: var(--tkt-bg) !important;
+  overflow: hidden !important;
+}
+body {
+  margin: 0 !important;
+  padding: 6px 16px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  width: 100% !important;
+  background: var(--tkt-bg) !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  box-sizing: border-box !important;
+}
+html body #header,
+html body div#header,
+html body table,
+html body tbody,
+html body tr,
+html body td,
+html body center,
+html body .tdcenter,
+html body span.hitem,
+html body div.hitem {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+html body #header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  width: auto !important;
+}
+html body a.hitem,
+html body button.hitem,
+html body .hitem > a,
+html body .hitem > button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 5px !important;
+  font-family: var(--tkt-sans) !important;
+  font-size: calc(var(--tkt-fs) - 0.3px) !important;
+  font-weight: 500 !important;
+  line-height: 1.2 !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  white-space: nowrap !important;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease, transform 0.08s ease;
+}
+html body a.hitem:active, html body .hitem > a:active { transform: scale(0.97); }
+
+/* Pills mode */
+html[data-tkt-toolbar="pills"] .tkt-tb-row {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+html[data-tkt-toolbar="pills"] a.hitem,
+html[data-tkt-toolbar="pills"] button.hitem,
+html[data-tkt-toolbar="pills"] .hitem > a,
+html[data-tkt-toolbar="pills"] .hitem > button {
+  background: var(--tkt-pill) !important;
+  border: 1px solid var(--tkt-border) !important;
+  border-radius: var(--tkt-r-btn) !important;
+  padding: var(--tkt-pill-py) var(--tkt-pill-px) !important;
+  margin: 0 3px !important;
+  color: var(--tkt-fg-soft) !important;
+}
+html[data-tkt-toolbar="pills"] .tkt-tb-row > a.hitem,
+html[data-tkt-toolbar="pills"] .tkt-tb-row > button.hitem,
+html[data-tkt-toolbar="pills"] .tkt-tb-row > .hitem > a,
+html[data-tkt-toolbar="pills"] .tkt-tb-row > .hitem > button { margin: 0 !important; }
+html[data-tkt-toolbar="pills"] a.hitem:hover,
+html[data-tkt-toolbar="pills"] .hitem > a:hover {
+  background: var(--tkt-pill-hover) !important;
+  color: var(--tkt-fg) !important;
+  border-color: var(--tkt-border-strong) !important;
+}
+
+/* Segmented bar mode */
+html[data-tkt-toolbar="segmented"] .tkt-tb-row {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 2px !important;
+  background: var(--tkt-surface) !important;
+  border: 1px solid var(--tkt-border) !important;
+  border-radius: var(--tkt-r-seg-outer) !important;
+  padding: 3px !important;
+}
+html[data-tkt-toolbar="segmented"] a.hitem,
+html[data-tkt-toolbar="segmented"] button.hitem,
+html[data-tkt-toolbar="segmented"] .hitem > a,
+html[data-tkt-toolbar="segmented"] .hitem > button {
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--tkt-r-seg-inner) !important;
+  padding: 5px 15px !important;
+  margin: 0 !important;
+  color: var(--tkt-fg-soft) !important;
+}
+html[data-tkt-toolbar="segmented"] a.hitem:hover,
+html[data-tkt-toolbar="segmented"] .hitem > a:hover {
+  background: var(--tkt-pill-hover) !important;
+  color: var(--tkt-fg) !important;
+}
+
+html body a.hitem.tkt-active, html body .hitem > a.tkt-active {
+  background: var(--tkt-accent-soft) !important;
+  color: var(--tkt-fg) !important;
+  border-color: var(--tkt-accent-border) !important;
+  font-weight: 600 !important;
+}
+html[data-tkt-sync="subtle"] a#sync, html[data-tkt-sync="subtle"] .hitem > a#sync, html[data-tkt-sync="subtle"] a.tkt-sync {
+  color: var(--tkt-accent) !important;
+}
+html[data-tkt-sync="accent"] a#sync, html[data-tkt-sync="accent"] .hitem > a#sync, html[data-tkt-sync="accent"] a.tkt-sync {
+  background: var(--tkt-accent-soft) !important;
+  color: var(--tkt-accent) !important;
+  border-color: var(--tkt-accent-border) !important;
+}
+html body a#sync:hover, html body .hitem > a#sync:hover, html body a.tkt-sync:hover,
+html body a#sync.tkt-sync-pending, html body .hitem > a#sync.tkt-sync-pending {
+  background: var(--tkt-accent) !important;
+  color: var(--tkt-accent-fg) !important;
+  border-color: transparent !important;
+  font-weight: 600 !important;
+}

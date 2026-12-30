@@ -1,0 +1,13 @@
+[project]
+name = "takto-anki"
+version = "0.5.0"
+description = "Tactile, calm, distraction-free UI and theme engine for Anki."
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py39"
